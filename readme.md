@@ -1,6 +1,6 @@
-# Shopping Cart Application
+# Form Validation Exercise
 
-This is a solution to an academic assignment to build a shopping cart application to practice Array Manipulation and DOM Manipulation utilizing JavaScript and HTML.
+This is a solution to an academic assignment to build a validated form to practice Form Validation and DOM Manipulation utilizing JavaScript and HTML.
 
 ## Table of Contents
 
@@ -14,24 +14,21 @@ This is a solution to an academic assignment to build a shopping cart applicatio
 
 ### Screenshot
 
-![](./images/Screenshot%202025-09-25%20131554.png)
+![](./images/Screenshot%202025-09-29%20233216.png)
 
 ### Features
 
-#### Add Products:
+#### Field Validation:
 
-- Test adding products with different names and prices.
-- Ensure each product appears in the list with the correct price.
+- Utilizes input validity object to identify improper values for each field
+- Regex is used as a pattern for password validity
+- Confirm password field is compared to Password field as a separate validity check
 
-#### Remove Products:
-- Test removing products from the cart.
-- Verify that the total price updates accurately after removing items.
+#### Username Saved:
+- Username is saved to local storage upon successful form validation and submission
 
-#### Edge Cases:
-- Attempt to add products with empty names or invalid prices and ensure the application handles these cases gracefully.
-
-#### Enhance the App (Optional):
-- Allow users to update the quantity of products in the cart and recalculate the total price.
+#### Final Valdation Check and Focus:
+- Before final form submission, all fields are checked again and any invalid fields are then focused
 
 ### Built with
 
